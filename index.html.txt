@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LBA Global Medical Directory™</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #0f172a;
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    font-size: 1.1rem;
+}
+
+.hero button {
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #1d4ed8;
+}
+
+/* Features */
+.features {
+    padding: 60px 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.features h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.8rem;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h4 {
+    margin-bottom: 10px;
+}
+
+/* Doctors Section */
+.directory {
+    padding: 60px 40px;
+    background: #f1f5f9;
+}
+
+.directory h3 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.doctor-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.doctor-card h4 {
+    margin-bottom: 5px;
+}
+
+.doctor-card span {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+@media(max-width:768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>LBA Global Medical Directory™</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Doctors</a>
+        <a href="#">About</a>
+        <a href="enterprise.html">Enterprise</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Connecting Patients With Trusted Healthcare Professionals Worldwide</h2>
+    <p>
+        A secure and intelligent medical directory platform designed for global access to verified doctors,
+        clinics, and healthcare organizations.
+    </p>
+    <button>Find a Doctor</button>
+</section>
+
+<section class="features">
+    <h3>Platform Features</h3>
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h4>Verified Listings</h4>
+            <p>All medical professionals are verified for authenticity and compliance.</p>
+        </div>
+        <div class="feature-card">
+            <h4>Global Access</h4>
+            <p>Search and connect with healthcare providers across multiple countries.</p>
+        </div>
+        <div class="feature-card">
+            <h4>Secure Infrastructure</h4>
+            <p>Enterprise‑grade security to protect medical information and user data.</p>
+        </div>
+        <div class="feature-card">
+            <h4>Enterprise Integration</h4>
+            <p>Scalable solutions for hospitals, clinics, and healthcare networks.</p>
+        </div>
+    </div>
+</section>
+
+<section class="directory">
+    <h3>Featured Doctors</h3>
+    <div class="doctor-grid">
+        <div class="doctor-card">
+            <h4>Dr. Sarah Mitchell</h4>
+            <span>Cardiology — New York, USA</span>
+        </div>
+        <div class="doctor-card">
+            <h4>Dr. Ahmed Khan</h4>
+            <span>Orthopedics — London, UK</span>
+        </div>
+        <div class="doctor-card">
+            <h4>Dr. Maria Rodriguez</h4>
+            <span>Pediatrics — Madrid, Spain</span>
+        </div>
+        <div class="doctor-card">
+            <h4>Dr. James Lee</h4>
+            <span>Dermatology — Toronto, Canada</span>
+        </div>
+    </div>
+</section>
+
+<footer>
+© 2026 LBA Global Medical Directory™ | Secure Medical Network Infrastructure
+</footer>
+
+</body>
+</html>
